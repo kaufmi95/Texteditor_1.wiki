@@ -8,7 +8,8 @@
 ## b) Anreicherung der User-Stories
 
 
-## d) Dokumentation wichtiger Code Snippets
+## c) Dokumentation wichtiger Code Snippets
 
 
-## e) Testfälle
+## d) Testfälle
+
