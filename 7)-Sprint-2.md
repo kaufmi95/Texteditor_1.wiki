@@ -8,7 +8,9 @@
 ## b) Anreicherung der User-Stories
 
 
-## d) Dokumentation wichtiger Code Snippets
+## c) Dokumentation wichtiger Code Snippets
 
 
-## e) Testfälle
+## d) Testfälle
+
+Sind die zwei Kategorien (Schriftart und EInfügen) ersichtlich?
