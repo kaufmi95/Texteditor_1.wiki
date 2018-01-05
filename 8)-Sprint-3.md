@@ -9,9 +9,6 @@
 ## b) Anreicherung der User-Stories
 
 
-## c) UML-Package
-
-
 ## d) Dokumentation wichtiger Code Snippets
 
 
