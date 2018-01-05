@@ -13,5 +13,24 @@
 
 ## c) Dokumentation wichtiger Code Snippets
 
+`//1 Aufbaustufe`
+ 
+`JPanel panel1 = new JPanel(new FlowLayout(FlowLayout.LEFT));`
+
+`panel1.add(cutButton);`
+
+`panel1.add(copyButton);`
+
+`panel1.add(pasteButton);`
+
+`panel1.add(Box.createHorizontalStrut(50));`
+
+`panel1.add(undoButton); `
+
+`panel1.add(redoButton);`
+
+
+Es wurde zusätzlich zu den zwei ersten Panels ein Drittes erstellt (Panel 1). 
+Zudem wurden alle benötigten Buttons hinzugefügt und die Abstände angepasst.
 
 ## d) Testfälle
