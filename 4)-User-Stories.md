@@ -1,6 +1,5 @@
 Nr. |  User-Story | Akzeptanzkriterium | Priorisierung | Storypoint (Komplexität)
 ***
-***
 1. 
 ***
 2.
