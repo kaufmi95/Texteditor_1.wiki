@@ -34,3 +34,9 @@ Es wurde zusätzlich zu den zwei ersten Panels ein Drittes erstellt (Panel 1).
 Zudem wurden alle benötigten Buttons hinzugefügt und die Abstände angepasst.
 
 ## d) Testfälle
+
+Verteilen sich alle Buttons auf drei Panels?  
+
+Befindet sich die Copy-, Pastebuttons und die Undo-, Redobuttons auf dem obersten Panel?  
+
+Sind sie durch grössere Abstände gekennzeichnet?
