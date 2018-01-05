@@ -13,4 +13,4 @@
 
 ## d) Testfälle
 
-Sind die zwei Kategorien (Schriftart und EInfügen) ersichtlich?
+Sind die zwei Kategorien (Schriftart und Einfügen) ersichtlich?
