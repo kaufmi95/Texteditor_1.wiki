@@ -2,7 +2,7 @@
 
 | Zeitaufwand | User Story |
 |-|-|
-| .. Minuten | Als Benutzer möchte ich die Kategorien Schriftart und Einfügen haben um Befehle schneller zu finden.|
+| 60 Minuten | Als Benutzer möchte ich die Kategorien Schriftart und Einfügen haben um Befehle schneller zu finden.|
 
 
 ## b) Anreicherung der User-Stories
