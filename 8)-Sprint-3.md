@@ -7,7 +7,13 @@
 
 ### Tasks:
 User Story 5:
-* Befehle im Code identifizieren und Position ändern.
+* Befehle im Code identifizieren.
+* Position ändern und platzieren.
+
+User Story 6:
+* Zu jedem Befehl ein passendes Bild recherchieren.
+* Textfelder umwandeln in Bildbuttons.
+* Text durch Bilder ersetzten. 
 
 ## b) Anreicherung der User-Stories
 
