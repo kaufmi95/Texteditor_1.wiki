@@ -8,8 +8,14 @@
 
 ## b) Anreicherung der User-Stories
 
+User Story 1:   
+Programm in 3 Panels unterteilt in denen die Funktionen untergebracht sind.   
 
+User Story 2:   
+Gut Positioniert heisst, dass sie nebeneinander stehen und jede Funktion, Copy und Paste, sein eigenes Kästchen hat. Gewählt können die beiden Funktionen nur per Mausklick.   
 
+User Story 3:   
+Gut Positioniert heisst, dass sie nebeneinander stehen und jede Funktion, Undo und Redo, sein eigenes Kästchen hat. Gewählt können die beiden Funktionen nur per Mausklick.
 
 ## c) Dokumentation wichtiger Code Snippets
 
