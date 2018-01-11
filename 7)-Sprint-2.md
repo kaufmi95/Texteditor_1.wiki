@@ -6,8 +6,9 @@
 
 ### Tasks:
 User Story 4:
-* Zwei Textfelder in Code integrieren und diesem mit den beiden Wörtern Schriftart und Einfügen.
-* Positionieren der beiden Textfelder.
+* Zusätzliches JPanel mit den überschriften erstellen.
+* Beide überschriften im JPanel erstellen.
+* Schriftart und Schriftgrösse ändern
 
 ## b) Anreicherung der User-Stories
 
