@@ -7,7 +7,7 @@
 ### Tasks:
 User Story 4:
 * Zusätzliches JPanel mit den überschriften erstellen.
-* Beide überschriften im JPanel erstellen.
+* Beide Überschriften im JPanel erstellen.
 * Schriftart und Schriftgrösse ändern
 
 ## b) Anreicherung der User-Stories
