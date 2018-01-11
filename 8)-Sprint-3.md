@@ -20,10 +20,10 @@ User Story 5:
 Alle Buttons sind linksbündig unter der Kategorie positioniert.
    
 Unter Schriftart stehen folgende Funktionsbuttons:   
-* 
+* Textart, Textgrösse, Zentrierung, fett, kursiv, unterstrichen und Farbe
 
 Unter Einfügen stehen folgende Funktionsbuttons:   
-* 
+* Picture Insurt, Picture Delete, Bullets Insert, Bullets Remove, Numbers Insert und Numbers Remove
 
 
 User Story 6:   
@@ -32,7 +32,21 @@ Beispiel: Cut-Funktion --> Schere
 
 ## c) Dokumentation wichtiger Code Snippets
 
+Kategorien wurden in zwei Teile gegliedert.
 
+1. Teil:   
+		`JPanel panel2 = new JPanel(new FlowLayout(FlowLayout.LEFT));`
+		`panel2.add(insertPictureButton);`
+		`panel2.add(deletePictureButton)`
+2. Teil:   
+Wird durch horizontalen Abstand getrennt.   
+		`panel2.add(Box.createHorizontalStrut(75));`
+		`panel2.add(textAlignComboBox__);`
+		`panel2.add(fontSizeComboBox__);`
+		`panel2.add(fontFamilyComboBox__);	`
+   
+Wird für restliche Buttons wiederholt.   
+   
 User Story 6 konnte zeitlich nicht realisiert werden.
 
 ## d) Testfälle
