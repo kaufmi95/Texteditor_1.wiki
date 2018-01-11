@@ -1,4 +1,4 @@
-## 1. Checkout
+## Checkout
 
 Als erstes muss das Maven-Projekt von GitHub heruntergeladen und in Eclipse importiert werden.
 
