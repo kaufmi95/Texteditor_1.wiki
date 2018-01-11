@@ -17,6 +17,22 @@ Es erscheinen die zwei Kategorien Schriftart und Einfügen über den entsprechen
    
 ## c) Dokumentation wichtiger Code Snippets
 
+Jpanel erstellen:   
+		`//2. Ausbaustufe`
+		`JPanel titel = new JPanel(new FlowLayout(FlowLayout.LEFT));`
+        `JPanel panel = new JPanel();`
+        `JLabel gruppe1 = new JLabel("Einfügen");`
+        `JLabel gruppe2 = new JLabel("Schriftart");`
+        `Font font = new Font("Arial Hebrew", Font.BOLD,10);`
+        `gruppe1.setFont(font);`
+        `gruppe2.setFont(font);`
+        `titel.add(Box.createHorizontalStrut(20));`
+        `titel.add(gruppe1);`
+        `titel.add(Box.createHorizontalStrut(240));`
+        `titel.add(gruppe2);`
+   
+Änderung der Schriftart und Schriftgrösse:   
+` Font font = new Font("Arial Hebrew", Font.BOLD,10)`
 
 ## d) Testfälle
 
