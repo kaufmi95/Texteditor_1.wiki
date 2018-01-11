@@ -7,6 +7,12 @@
 
 ## b) Anreicherung der User-Stories
 
+User Story 5:   
+Programm in 3 Panels unterteilt in denen die Funktionen untergebracht sind.   
+
+User Story 6:   
+Anstelle der schriftlichen Befehlen befindnen sich Bilder. Diese Bilder representieren bildlich die Befehle.   
+Beispiel: Cut-Funktion --> Schere
 
 ## c) Dokumentation wichtiger Code Snippets
 
