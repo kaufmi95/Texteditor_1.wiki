@@ -1,1 +1,1 @@
-Welcome to the Texteditor_1 wiki!
+Dokumentation unserer Gruppenarbeit mit dem Thema Texteditor.
