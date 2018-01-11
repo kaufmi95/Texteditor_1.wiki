@@ -6,6 +6,7 @@
 | 20 Minuten | Als Benutzer möchte ich die Copy/Paste/Cut – Befehle gut positioniert in der obersten Leiste haben um effizient arbeiten zu können.|
 | 20 Minuten | Als Benutzer möchte ich die Undo/Redo – Funktionen gut positioniert in der obersten Leiste haben um effizient arbeiten zu können.|
 
+### Tasks:
 User Story 1:
 * Einfügen eines neuen JPanel bei den beiden vorhandenen Panels.
 
