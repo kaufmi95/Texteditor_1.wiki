@@ -4,6 +4,10 @@
 |-|-|
 | 60 Minuten | Als Benutzer möchte ich die Kategorien Schriftart und Einfügen haben um Befehle schneller zu finden.|
 
+## Tasks
+User Story 4:
+* Zwei Textfelder in Code integrieren und diesem mit den beiden Wörtern Schriftart und Einfügen.
+* Positionieren der beiden Textfelder.
 
 ## b) Anreicherung der User-Stories
 
