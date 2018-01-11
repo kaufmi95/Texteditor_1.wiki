@@ -8,7 +8,14 @@
 ## b) Anreicherung der User-Stories
 
 User Story 5:   
-Programm in 3 Panels unterteilt in denen die Funktionen untergebracht sind.   
+Alle Buttons sind linksbündig unter der Kategorie positioniert.
+   
+Unter Schriftart stehen folgende Funktionsbuttons:   
+* 
+
+Unter Einfügen stehen folgende Funktionsbuttons:   
+* 
+
 
 User Story 6:   
 Anstelle der schriftlichen Befehlen befindnen sich Bilder. Diese Bilder representieren bildlich die Befehle.   
