@@ -24,7 +24,7 @@ Beispiel: Cut-Funktion --> Schere
 ## c) Dokumentation wichtiger Code Snippets
 
 
-User Story 6 konnte zeitlich nicht beendet werden.
+User Story 6 konnte zeitlich nicht realisiert werden.
 
 ## d) Testfälle
 
